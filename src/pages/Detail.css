@@ -1,0 +1,14 @@
+.container {
+
+    padding: 100px 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container img {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 20px;
+}
+
+
